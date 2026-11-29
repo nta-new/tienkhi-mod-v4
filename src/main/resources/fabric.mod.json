@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "tienkhi",
+  "version": "${version}",
+  "name": "Tiên Khí - Linh Thạch & Cuốc Băng",
+  "description": "Linh Thạch rơi ra khi hạ gục Warden, Cuốc Băng Tiên Khí và Rìu Chiến Băng Linh Hồn.",
+  "authors": ["Nta"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.tienkhi.TienKhiMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

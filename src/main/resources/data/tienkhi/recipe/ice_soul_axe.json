@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": "minecraft:diamond",
+    "T": "tienkhi:linh_thach",
+    "G": "minecraft:gold_ingot",
+    "L": "minecraft:lapis_lazuli",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "DT",
+    "GS",
+    "LS"
+  ],
+  "result": { "id": "tienkhi:ice_soul_axe", "count": 1 }
+}

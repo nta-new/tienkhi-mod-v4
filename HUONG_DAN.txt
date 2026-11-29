@@ -1,0 +1,35 @@
+MOD TIEN KHI - Fabric cho Minecraft 1.21.11  (tac gia: Nta)
+============================================================
+Gom: Linh Thach (roi ra khi giet Warden), Cuoc Bang Tien Khi va Riu Chien Bang Linh Hon.
+
+CACH 1 - Build tren GitHub (khong can cai gi tren may):
+  1. Tao tai khoan GitHub, tao repository moi (Private cung duoc).
+  2. Tai TOAN BO noi dung thu muc nay len repository (nho thu muc .github).
+  3. Vao tab Actions -> "build" -> Run workflow.
+  4. Khi xong, bam vao lan chay -> muc Artifacts -> tai "tienkhi-mod".
+  5. Giai nen, lay file tienkhi-1.2.0.jar (KHONG lay file ...-sources.jar).
+
+CACH 2 - Build tren may:
+  1. Cai JDK 21 (https://adoptium.net) va Gradle 9.x (https://gradle.org/install).
+  2. Mo cmd trong thu muc nay, chay:  gradle build
+  3. File jar nam o build/libs/tienkhi-1.2.0.jar
+
+CAI DAT:
+  - Cai Fabric Loader (0.18.x tro len) cho 1.21.11 va Fabric API.
+  - Chep tienkhi-1.2.0.jar vao thu muc mods.
+
+CO CHE:
+  - Giet Warden: luon roi 1 Linh Thach (va Sculk Catalyst nhu thuong).
+    Sua o: src/main/resources/data/minecraft/loot_table/entities/warden.json
+  - Cong thuc cuoc (che tao):
+        Kim cuong | Linh Thach | Vang (thoi vang)
+        Lapis     | Que        | Lapis
+                  | Que        |
+  - Cong thuc riu (che tao, hinh dang giong riu):
+        Kim cuong | Linh Thach
+        Vang      | Que
+        Lapis     | Que
+  - Cuoc: do ben 2397 (+18% so voi netherite), toc do 10.35 (+15%), sat thuong cong them 19 (netherite 4 + 15).
+  - Riu : do ben 2397 (+18%), toc do chat 10.35 (+15%), sat thuong +5 so voi riu netherite (15 thay vi 10).
+    Sua o: src/main/java/com/tienkhi/TienKhiMod.java (ToolMaterial)
+  - Neu Gradle bao khong tim thay phien ban nao do, sua trong gradle.properties theo https://fabricmc.net/develop/
